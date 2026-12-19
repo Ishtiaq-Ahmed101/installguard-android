@@ -1,4 +1,5 @@
 # InstallGuard for Android
+the trick is to forget the password after installation so you could not delete it or remove protection . only way reset the phone.
 
 **An Android family-safety and device-restriction application.**
 
